@@ -8,13 +8,22 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/silverstripe-4-5-compatibility/d/monthly)](https://packagist.org/packages/sunnysideup/silverstripe-4-5-compatibility)
 
 
-## Documentation
+## TL;DR
 
+To reduce compatibility issues between SilverStripe 4 and 5,
+you can install.
 
+If required, you can add the following to your `.env` file:
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/silverstripe-4-5-compatibility/classes.xhtml)
+`SS_MAJOR_VERSION_IS_4=true`
+
+OR
+
+`SS_MAJOR_VERSION_IS_5=true`
+
+### Email issue
+
+see: https://github.com/sunnysideup/silverstripe-test-email/blob/master/_config/config.yml
 
 
 ## Requirements
